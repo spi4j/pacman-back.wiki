@@ -14,4 +14,4 @@ N'hésitez pas à consulter cette page pour découvrir toutes les fonctionnalit�
 
 Une documentation pour un démarrage rapide basé sur l'exemple E-BookStore est disponible à l'adresse suivante :
 
-👉 [https://spi4j.github.io/pacman-back/isd](https://spi4j.github.io/pacman-back/fr.pacman.doc/isd/)
+👉 [https://spi4j.github.io/pacman-back/isd-ebookstore](https://spi4j.github.io/pacman-back/isd-ebookstore/)
