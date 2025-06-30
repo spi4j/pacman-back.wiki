@@ -12,3 +12,6 @@ La documentation complète pour l'installation et l'utilisation de **Pacman** es
 
 N'hésitez pas à consulter cette page pour découvrir toutes les fonctionnalités, les instructions d'installation et les exemples d'utilisation.
 
+Une documentation pour un démarrage rapide basé sur l'exemple E-BookStore est disponible à l'adresse suivante :
+
+👉 [https://spi4j.github.io/pacman-back/isd](https://spi4j.github.io/pacman-back/fr.pacman.doc/isd/)
